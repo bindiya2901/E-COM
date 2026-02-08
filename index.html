@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CodTech PWA Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0f0c29">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="nav-left">
+      <h1>⚡ CodTech Store <span id="cartCount">0</span></h1>
+    </div>
+
+    <div class="nav-right">
+      <button id="installBtn" class="nav-btn">Install App</button>
+      <button id="openCart" class="nav-btn">🛒 Cart</button>
+      <button id="checkoutTop" class="nav-btn checkout">Checkout</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2 class="typing">Shop the Future</h2>
+    <p>Offline • Fast • Animated • PWA</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+
+    <div class="product">
+      <img src="images/watch.jpg">
+      <h3>Smart Watch</h3>
+      <span class="price">₹2999</span>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/headphone.jpg">
+      <h3>Wireless Headphones</h3>
+      <span class="price">₹1999</span>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/mouse.jpg">
+      <h3>Gaming Mouse</h3>
+      <span class="price">₹3205</span>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- CART -->
+  <div id="cart" class="cart">
+    <h2>🛒 Your Cart</h2>
+    <button id="closeCart">✖</button>
+    <ul id="cartItems"></ul>
+    <p id="emptyCart">Cart is empty</p>
+    <button id="checkoutBtn">Checkout</button>
+  </div>
+
+  <!-- ORDER SUMMARY MODAL -->
+  <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <h2>✅ Order Summary</h2>
+      <ul id="orderList"></ul>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>csbindiyapinkygowda29@gmail.com</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+</body>
+</html>
